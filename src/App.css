@@ -1,0 +1,14 @@
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .nav-desktop {
+    display: none !important;
+  }
+  .nav-mobile-btn {
+    display: flex !important;
+  }
+}
